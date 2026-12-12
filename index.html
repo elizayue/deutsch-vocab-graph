@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>德语 + 英语词汇知识图谱 · 第 1–28 课</title>
+<meta name="description" content="Eliza 夜间德语与雅思英语课（第 1–28 课）词汇知识图谱：按主题分组，显示词族、反义、动词-名词、动静配对和德英对应关系。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>德语 + 英语词汇知识图谱</h1>
+    <p class="sub" id="subline">第 1–28 课 · 夜间德语课与雅思英语课</p>
+  </div>
+  <div class="views" role="tablist" aria-label="视图">
+    <button class="vbtn active" data-view="graph" role="tab">知识图谱</button>
+    <button class="vbtn" data-view="list" role="tab">词汇列表</button>
+    <button class="vbtn" data-view="rel" role="tab">关系一览</button>
+  </div>
+</header>
+
+<section class="controls" aria-label="筛选">
+  <div class="seg" role="group" aria-label="语言">
+    <button class="sbtn active" data-lang="both">德语 + 英语</button>
+    <button class="sbtn" data-lang="de">只看德语</button>
+    <button class="sbtn" data-lang="en">只看英语</button>
+  </div>
+  <label class="search"><span class="vh">搜索</span><input id="q" type="search" placeholder="搜索：德语 / 英语 / 中文，如 Wohnung、commute、房租" autocomplete="off"></label>
+  <label class="sel"><span>主题</span><select id="topic"><option value="">全部主题</option></select></label>
+  <label class="sel"><span>课次</span><select id="lesson"><option value="">全部课次</option></select></label>
+  <label class="chk"><input type="checkbox" id="showLabels" checked> 显示词义</label>
+  <label class="chk"><input type="checkbox" id="showCross" checked> 显示德英对应</label>
+  <button class="sbtn" id="reset">重置</button>
+</section>
+
+<main>
+  <section id="graphView" class="view">
+    <div class="graphwrap">
+      <svg id="graph" role="img" aria-label="词汇知识图谱"></svg>
+      <div class="zoomer">
+        <button id="zin" title="放大">＋</button>
+        <button id="zout" title="缩小">－</button>
+        <button id="zfit" title="适应窗口">适应</button>
+      </div>
+      <div class="hint" id="hint">点一个词查看详情和关联词 · 拖动平移 · 滚轮或双指缩放 · 点主题名只看该主题</div>
+      <div class="empty" id="empty" hidden>没有符合条件的词，换个关键词或筛选试试。</div>
+    </div>
+    <aside class="legend" id="legend"></aside>
+  </section>
+
+  <section id="listView" class="view" hidden>
+    <div class="listbar"><span id="listCount"></span><span class="muted">点任意一行可在图谱中定位并查看关联词</span></div>
+    <div id="listBody"></div>
+  </section>
+
+  <section id="relView" class="view" hidden>
+    <p class="muted" id="relIntro"></p>
+    <div id="relBody"></div>
+  </section>
+</main>
+
+<aside class="detail" id="detail" hidden aria-live="polite">
+  <button class="close" id="detailClose" aria-label="关闭">×</button>
+  <div id="detailBody"></div>
+</aside>
+
+<footer class="foot">
+  <span id="footStats"></span>
+  <span>来源：第 1–28 课课文中的德语“新词”和英语“核心词”，另收录课中明确教过的固定表达。</span>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

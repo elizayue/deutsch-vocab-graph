@@ -1,0 +1,298 @@
+﻿词 A,语言 A,关系,词 B,语言 B,说明
+legen,德语,动静配对,liegen,德语,放下去 ↔ 平放着
+stellen,德语,动静配对,stehen,德语,立放下去 ↔ 立着
+hängen,德语,动静配对,legen,德语,挂着 / 挂上去
+warm,德语,反义,kalt,德语,暖和 ↔ 冷
+heiß,德语,反义,kalt,德语,热 ↔ 冷
+links,德语,反义,rechts,德语,左 ↔ 右
+der Vorteil,德语,反义,der Nachteil,德语,优点 ↔ 缺点
+die Zukunft,德语,反义,die Vergangenheit,德语,未来 ↔ 过去
+der Anfang,德语,反义,das Ende,德语,开始 ↔ 结束
+pünktlich,德语,反义,verspätet,德语,准时 ↔ 迟到
+teuer,德语,反义,billig,德语,贵 ↔ 便宜
+teuer,德语,近义,günstig,德语,贵 ↔ 便宜合算
+billig,德语,近义,günstig,德语,都表示便宜
+einfach,德语,反义,schwierig,德语,简单 ↔ 困难
+sicher,德语,反义,gefährlich,德语,安全 ↔ 危险
+gemeinsam,德语,反义,allein,德语,一起 ↔ 独自
+verheiratet,德语,反义,ledig,德语,已婚 ↔ 单身
+vorher,德语,反义,nachher,德语,在那之前 ↔ 在那之后
+früher,德语,反义,später,德语,更早/以前 ↔ 更晚/以后
+die Frage,德语,配对,die Antwort,德语,问题 ↔ 回答
+einsteigen (可分) → ist eingestiegen,德语,反义,aussteigen（可分）,德语,上车 ↔ 下车
+kommen,德语,反义,gehen,德语,来 ↔ 去
+aufwachen,德语,反义,einschlafen,德语,醒来 ↔ 入睡
+kaufen,德语,相关,bezahlen,德语,买 → 付款
+heute,德语,相关,morgen,德语,今天 / 明天
+feiern → hat gefeiert,德语,动词-名词,die Feier,德语,庆祝 → 庆祝会
+feiern → hat gefeiert,德语,动词-名词,das Fest,德语,庆祝 → 节日
+schenken → hat geschenkt,德语,动词-名词,das Geschenk,德语,送 → 礼物
+einladen → hat eingeladen,德语,动词-名词,die Einladung,德语,邀请 → 邀请函
+helfen → hat geholfen,德语,动词-名词,die Hilfe,德语,帮助 → 帮助
+wählen,德语,动词-名词,die Wahl,德语,选择 → 选择
+vorbereiten,德语,动词-名词,die Vorbereitung,德语,准备 → 准备工作
+planen,德语,动词-名词,der Plan,德语,计划 → 计划
+planen,德语,词族,der Zeitplan,德语,计划 → 时间表
+erfolgreich,德语,词族,der Erfolg,德语,成功的 ↔ 成功
+Viel Erfolg!,德语,词族,der Erfolg,德语,祝顺利
+"hoffen（hofft, hat gehofft）",德语,动词-名词,die Hoffnung,德语,希望 → 希望
+"meinen（meint, hat gemeint）",德语,动词-名词,die Meinung,德语,认为 → 看法
+Meiner Meinung nach …,德语,词族,die Meinung,德语,依我看
+verspätet,德语,词族,die Verspätung,德语,迟到的 → 延误
+anrufen,德语,动词-名词,der Anruf,德语,打电话 → 来电
+zurückrufen（可分）→ hat zurückgerufen,德语,动词-名词,der Anruf,德语,回电话
+"regnen（es regnet, hat geregnet）",德语,动词-名词,der Regen,德语,下雨 → 雨
+es regnet,德语,词族,der Regen,德语,
+"schneien（es schneit, hat geschneit）",德语,动词-名词,der Schnee,德语,下雪 → 雪
+es schneit,德语,词族,der Schnee,德语,
+windig,德语,词族,der Wind,德语,有风的 ↔ 风
+sonnig,德语,词族,die Sonne,德语,晴朗的 ↔ 太阳
+dauern,德语,动词-名词,die Dauer,德语,持续 → 持续时间
+umziehen（可分）,德语,动词-名词,der Umzug,德语,搬家 → 搬家
+bestellen,德语,动词-名词,die Bestellung,德语,点餐 → 点单
+anfangen,德语,近义,beginnen → hat begonnen,德语,开始
+der Beruf,德语,相关,arbeiten,德语,职业 ↔ 工作
+das Studium,德语,词族,studieren,德语,学业 ↔ 读大学
+die Uhr,德语,词族,die Uhrzeit,德语,钟 ↔ 钟点
+die Zeit,德语,词族,der Zeitraum,德语,时间 ↔ 时段
+die Zeit,德语,词族,der Zeitplan,德语,
+der Tag,德语,词族,der Feiertag,德语,天 ↔ 假日
+der Tag,德语,词族,der Geburtstag,德语,天 ↔ 生日
+der Tag,德语,词族,der Wochentag,德语,
+das Jahr,德语,词族,die Jahreszeit,德语,年 ↔ 季节
+das Zimmer,德语,词族,das Wohnzimmer,德语,房间 ↔ 客厅
+das Zimmer,德语,词族,das Schlafzimmer,德语,房间 ↔ 卧室
+die Stadt,德语,相关,das Zentrum,德语,城市 ↔ 市中心
+froh,德语,反义,traurig,德语,高兴 ↔ 难过
+die Wohnung,德语,相关,die Miete,德语,公寓 ↔ 房租
+der Arzt,德语,相关,die Praxis,德语,医生 ↔ 诊所
+die Apotheke,德语,相关,die Tablette,德语,药店 ↔ 药片
+das Café,德语,近义,das Restaurant,德语,咖啡馆 / 餐厅
+der Bus,德语,相关,die Haltestelle,德语,公交 ↔ 站点
+der Zug,德语,相关,der Bahnhof,德语,火车 ↔ 火车站
+das Flugzeug,德语,词族,der Flughafen,德语,飞机 ↔ 机场
+essen,德语,相关,trinken,德语,吃 / 喝
+die Rechnung,德语,相关,bezahlen,德语,账单 ↔ 付款
+gern,德语,比较级,lieber,德语,喜欢 → 更愿意
+besser,德语,相关,als,德语,比较级 + als
+langsam,德语,反义,schnell,德语,慢 ↔ 快
+oft,德语,近义,immer,德语,经常 / 总是
+zuerst,德语,顺序,dann,德语,首先 → 然后
+dann,德语,顺序,danach,德语,然后 → 之后
+schlafen,德语,词族,einschlafen,德语,睡觉 ↔ 入睡
+aufstehen,德语,顺序,aufwachen,德语,醒来 → 起床
+können,德语,相关,müssen,德语,情态动词
+müssen,德语,相关,wollen,德语,情态动词
+der Vater,德语,配对,die Mutter,德语,父亲 / 母亲
+der Bruder,德语,配对,die Schwester,德语,兄弟 / 姐妹
+der Sohn,德语,配对,die Tochter,德语,儿子 / 女儿
+die Eltern,德语,相关,der Vater,德语,父母
+die Eltern,德语,相关,die Mutter,德语,
+die Geschwister,德语,相关,der Bruder,德语,兄弟姐妹
+die Geschwister,德语,相关,die Schwester,德语,
+der Großvater (Opa),德语,配对,die Großmutter (Oma),德语,祖父 / 祖母
+der Onkel,德语,配对,die Tante,德语,叔叔 / 阿姨
+der Cousin,德语,配对,die Cousine,德语,堂表兄弟 / 堂表姐妹
+der Student,德语,配对,die Studentin,德语,男 / 女大学生
+der Winter,德语,反义,der Sommer,德语,冬天 ↔ 夏天
+absagen（可分）→ hat abgesagt,德语,相关,verschieben（不可分）→ hat verschoben,德语,取消 / 推迟
+die Verabredung,德语,相关,sich treffen（treffen → hat getroffen）,德语,约定 ↔ 见面
+liegen,德语,相关,stehen,德语,位置动词（Wo?）
+stehen,德语,相关,hängen,德语,位置动词（Wo?）
+legen,德语,相关,stellen,德语,放置动词（Wohin?）
+stellen,德语,相关,setzen,德语,放置动词（Wohin?）
+leihen → hat geliehen,德语,相关,brauchen → hat gebraucht,德语,
+danken → hat gedankt,德语,词族,Vielen Dank! / Danke schön!,德语,感谢
+der Frühling,德语,顺序,der Sommer,德语,季节
+der Sommer,德语,顺序,der Herbst,德语,季节
+der Herbst,德语,顺序,der Winter,德语,季节
+die Meinung,德语,相关,"denken（denkt, hat gedacht）",德语,看法
+der Wunsch,德语,相关,"hoffen（hofft, hat gehofft）",德语,愿望 ↔ 希望
+die Angst,德语,相关,nervös,德语,害怕 ↔ 紧张
+pünktlich ↔ rechtzeitig,德语,相关,pünktlich,德语,
+das Angebot,德语,相关,vergleichen,德语,方案 ↔ 比较
+der Monat,德语,相关,der Januar … der Dezember,德语,月份
+später,德语,近义,bald,德语,
+spacious,英语,反义,cramped,英语,宽敞 ↔ 狭窄
+spacious,英语,近义,cosy,英语,
+landlord,英语,配对,tenant,英语,房东 ↔ 租客
+rent,英语,相关,accommodation,英语,租金 ↔ 住处
+wake up,英语,顺序,get up,英语,醒来 → 起床
+put off,英语,近义,procrastinate,英语,推迟 / 拖延
+postpone / put off,英语,同义,put off,英语,推迟
+get in touch (with),英语,词族,keep in touch,英语,联系 / 保持联系
+unwind,英语,近义,wind down,英语,放松
+exhausted,英语,近义,burnt out,英语,精疲力尽
+burnout,英语,词族,burnt out,英语,倦怠
+motivation,英语,词族,motivated,英语,动力 ↔ 有动力的
+focus,英语,近义,concentration,英语,专注
+focus,英语,词族,focus on,英语,
+focus,英语,反义,distract,英语,专注 ↔ 分心
+efficient,英语,近义,productive,英语,高效
+productive,英语,词族,productivity,英语,高效 ↔ 效率
+priority,英语,词族,prioritise,英语,优先事项 ↔ 优先处理
+affordable,英语,相关,budget,英语,实惠 ↔ 预算
+convenient,英语,相关,reliable,英语,
+traffic congestion,英语,近义,traffic jam,英语,交通拥堵
+public transport,英语,相关,commute,英语,公共交通 ↔ 通勤
+destination,英语,相关,itinerary,英语,目的地 ↔ 行程
+destination,英语,相关,route,英语,目的地 ↔ 路线
+celebrate / celebration,英语,词族,festive atmosphere,英语,庆祝
+get-together,英语,近义,reunion,英语,聚会 / 团聚
+grateful,英语,近义,appreciate,英语,感激
+do someone a favour,英语,近义,give someone a hand,英语,帮忙
+rely on,英语,相关,trustworthy,英语,依靠 ↔ 可信的
+lend,英语,相关,do someone a favour,英语,
+relative,英语,相关,sibling,英语,亲戚 / 兄弟姐妹
+extended family,英语,对比,nuclear family,英语,大家庭 ↔ 核心家庭
+fluent,英语,相关,proficiency,英语,流利 ↔ 水平
+accurate,英语,对比,fluent,英语,准确 ↔ 流利
+mother tongue,英语,相关,immersion,英语,
+ambition,英语,相关,milestone,英语,志向 ↔ 里程碑
+achieve,英语,相关,work towards,英语,实现 ↔ 努力
+intend to,英语,相关,determined,英语,
+challenge,英语,词族,challenging,英语,挑战
+homesick,英语,相关,culture shock,英语,想家 / 文化冲击
+thesis,英语,相关,supervisor,英语,论文 ↔ 导师
+journal,英语,相关,publish,英语,期刊 ↔ 发表
+literature,英语,相关,evidence,英语,文献 ↔ 证据
+climate,英语,相关,forecast,英语,气候 ↔ 预报
+humid,英语,相关,mild,英语,
+freezing,英语,反义,mild,英语,严寒 ↔ 温和
+anxious,英语,相关,stressful,英语,焦虑 ↔ 压力大
+overwhelmed,英语,相关,stressful,英语,
+cope with,英语,相关,stressful,英语,应对压力
+frustrating,英语,反义,a sense of achievement,英语,沮丧 ↔ 成就感
+confident,英语,反义,anxious,英语,自信 ↔ 焦虑
+well-being,英语,相关,stressful,英语,
+diet,英语,相关,balanced,英语,饮食 ↔ 均衡
+nutritious,英语,近义,balanced,英语,
+takeaway,英语,反义,home-cooked,英语,外卖 ↔ 家常
+vegetarian,英语,相关,diet,英语,
+processed food,英语,反义,nutritious,英语,
+consumer,英语,相关,purchase,英语,消费者 ↔ 购买
+discount,英语,相关,impulse buying,英语,折扣 ↔ 冲动消费
+brand,英语,相关,quality,英语,
+second-hand,英语,相关,affordable,英语,
+device,英语,相关,digital,英语,设备 ↔ 数字的
+screen time,英语,相关,device,英语,
+spare time,英语,词族,in my spare time,英语,
+routine,英语,近义,schedule,英语,日常 / 日程
+deadline,英语,相关,schedule,英语,
+settle in,英语,顺序,relocate,英语,搬迁 → 安顿
+furnish,英语,近义,decorate,英语,配家具 / 装饰
+neighbourhood,英语,相关,suburb,英语,街区 / 郊区
+commute,英语,相关,rush hour,英语,通勤 ↔ 高峰
+cycle,英语,相关,pedestrian,英语,骑车 / 行人
+get around,英语,相关,route,英语,
+recover,英语,相关,symptom,英语,康复 ↔ 症状
+prevent,英语,相关,symptom,英语,
+sedentary,英语,相关,well-being,英语,
+workload,英语,相关,burnout,英语,工作量 → 倦怠
+occupation,英语,相关,career prospects,英语,职业 ↔ 前景
+colleague,英语,相关,supervisor,英语,同事 / 导师
+reply / respond,英语,相关,miss a call,英语,
+appointment,英语,相关,postpone / put off,英语,预约 ↔ 推迟
+keep up with,英语,词族,catch up on,英语,短语动词
+rewarding,英语,相关,a sense of achievement,英语,
+independent,英语,相关,overseas,英语,
+relative,英语,德英对应,die Tante,德语,同一话题/对应意思
+sibling,英语,德英对应,die Geschwister,德语,同一话题/对应意思
+extended family,英语,德英对应,die Familie,德语,同一话题/对应意思
+nuclear family,英语,德英对应,die Familie,德语,同一话题/对应意思
+get along with,英语,德英对应,die Familie,德语,同一话题/对应意思
+diet,英语,德英对应,das Gemüse,德语,同一话题/对应意思
+vegetarian,英语,德英对应,vegetarisch,德语,同一话题/对应意思
+cuisine,英语,德英对应,die Küche,德语,同一话题/对应意思
+takeaway,英语,德英对应,bestellen,德语,同一话题/对应意思
+home-cooked,英语,德英对应,kochen,德语,同一话题/对应意思
+routine,英语,德英对应,der Alltag,德语,同一话题/对应意思
+schedule,英语,德英对应,der Zeitplan,德语,同一话题/对应意思
+punctual,英语,德英对应,pünktlich,德语,同一话题/对应意思
+deadline,英语,德英对应,die Frist,德语,同一话题/对应意思
+spare time,英语,德英对应,die Freizeit,德语,同一话题/对应意思
+in my spare time,英语,德英对应,die Freizeit,德语,同一话题/对应意思
+wake up,英语,德英对应,aufwachen,德语,同一话题/对应意思
+get up,英语,德英对应,aufstehen,德语,同一话题/对应意思
+put off,英语,德英对应,verschieben（不可分）→ hat verschoben,德语,同一话题/对应意思
+unwind,英语,德英对应,spazieren gehen,德语,同一话题/对应意思
+It's pouring today.,英语,德英对应,"regnen（es regnet, hat geregnet）",德语,同一话题/对应意思
+Autumn is my favourite season because it's cool and dry.,英语,德英对应,der Herbst,德语,同一话题/对应意思
+comfortable clothes,英语,德英对应,tragen,德语,同一话题/对应意思
+a hoodie and sneakers,英语,德英对应,der Pullover,德语,同一话题/对应意思
+consumer,英语,德英对应,kaufen,德语,同一话题/对应意思
+purchase,英语,德英对应,kaufen,德语,同一话题/对应意思
+affordable,英语,德英对应,günstig,德语,同一话题/对应意思
+brand,英语,德英对应,die Qualität,德语,同一话题/对应意思
+quality,英语,德英对应,die Qualität,德语,同一话题/对应意思
+discount,英语,德英对应,der Preis,德语,同一话题/对应意思
+budget,英语,德英对应,das Geld,德语,同一话题/对应意思
+focus,英语,德英对应,lernen,德语,同一话题/对应意思
+assignment,英语,德英对应,die Aufgabe,德语,同一话题/对应意思
+lecturer,英语,德英对应,der Kurs,德语,同一话题/对应意思
+campus,英语,德英对应,die Universität,德语,同一话题/对应意思
+public transport,英语,德英对应,die U-Bahn,德语,同一话题/对应意思
+commute,英语,德英对应,fahren (du fährst / er fährt),德语,同一话题/对应意思
+traffic congestion,英语,德英对应,der Verkehr,德语,同一话题/对应意思
+convenient,英语,德英对应,praktisch,德语,同一话题/对应意思
+accommodation,英语,德英对应,die Wohnung,德语,同一话题/对应意思
+rent,英语,德英对应,die Miete,德语,同一话题/对应意思
+landlord,英语,德英对应,die Miete,德语,同一话题/对应意思
+neighbourhood,英语,德英对应,die Umgebung,德语,同一话题/对应意思
+neighbourhood,英语,德英对应,die Gegend,德语,同一话题/对应意思
+relocate,英语,德英对应,umziehen（可分）,德语,同一话题/对应意思
+unpack,英语,德英对应,der Karton,德语,同一话题/对应意思
+furnish,英语,德英对应,das Sofa,德语,同一话题/对应意思
+settle in,英语,德英对应,einziehen（可分）,德语,同一话题/对应意思
+handyman,英语,德英对应,der Nachbar,德语,同一话题/对应意思
+symptom,英语,德英对应,die Erkältung,德语,同一话题/对应意思
+recover,英语,德英对应,die Erkältung,德语,同一话题/对应意思
+well-being,英语,德英对应,der Körper,德语,同一话题/对应意思
+occupation,英语,德英对应,der Beruf,德语,同一话题/对应意思
+colleague,英语,德英对应,der Kollege,德语,同一话题/对应意思
+supervisor,英语,德英对应,der Chef,德语,同一话题/对应意思
+workload,英语,德英对应,die Arbeit,德语,同一话题/对应意思
+destination,英语,德英对应,die Reise,德语,同一话题/对应意思
+sightseeing,英语,德英对应,die Reise,德语,同一话题/对应意思
+itinerary,英语,德英对应,der Plan,德语,同一话题/对应意思
+celebrate / celebration,英语,德英对应,feiern → hat gefeiert,德语,同一话题/对应意思
+get-together,英语,德英对应,die Feier,德语,同一话题/对应意思
+reunion,英语,德英对应,die Familie,德语,同一话题/对应意思
+exchange gifts,英语,德英对应,das Geschenk,德语,同一话题/对应意思
+get in touch (with),英语,德英对应,erreichen → hat erreicht,德语,同一话题/对应意思
+appointment,英语,德英对应,der Termin,德语,同一话题/对应意思
+postpone / put off,英语,德英对应,verschieben（不可分）→ hat verschoben,德语,同一话题/对应意思
+reply / respond,英语,德英对应,die Nachricht,德语,同一话题/对应意思
+miss a call,英语,德英对应,der Anruf,德语,同一话题/对应意思
+grateful,英语,德英对应,danken → hat gedankt,德语,同一话题/对应意思
+do someone a favour,英语,德英对应,helfen → hat geholfen,德语,同一话题/对应意思
+lend,英语,德英对应,leihen → hat geliehen,德语,同一话题/对应意思
+give someone a hand,英语,德英对应,helfen → hat geholfen,德语,同一话题/对应意思
+reliable,英语,德英对应,pünktlich,德语,同一话题/对应意思
+route,英语,德英对应,der Weg,德语,同一话题/对应意思
+pedestrian,英语,德英对应,zu Fuß,德语,同一话题/对应意思
+cycle,英语,德英对应,das Fahrrad,德语,同一话题/对应意思
+climate,英语,德英对应,das Wetter,德语,同一话题/对应意思
+forecast,英语,德英对应,das Wetter,德语,同一话题/对应意思
+freezing,英语,德英对应,kalt,德语,同一话题/对应意思
+mild,英语,德英对应,warm,德语,同一话题/对应意思
+humid,英语,德英对应,nass,德语,同一话题/对应意思
+anxious,英语,德英对应,die Angst,德语,同一话题/对应意思
+stressful,英语,德英对应,nervös,德语,同一话题/对应意思
+confident,英语,德英对应,sicher,德语,同一话题/对应意思
+frustrating,英语,德英对应,traurig,德语,同一话题/对应意思
+rewarding,英语,德英对应,der Erfolg,德语,同一话题/对应意思
+mother tongue,英语,德英对应,die Sprache,德语,同一话题/对应意思
+fluent,英语,德英对应,die Sprache,德语,同一话题/对应意思
+overseas,英语,德英对应,die Zukunft,德语,同一话题/对应意思
+opportunity,英语,德英对应,die Möglichkeit,德语,同一话题/对应意思
+gain experience,英语,德英对应,die Erfahrung,德语,同一话题/对应意思
+device,英语,德英对应,das Gerät,德语,同一话题/对应意思
+ambition,英语,德英对应,der Wunsch,德语,同一话题/对应意思
+milestone,英语,德英对应,das Ziel,德语,同一话题/对应意思
+achieve,英语,德英对应,"schaffen（schafft, hat geschafft）",德语,同一话题/对应意思
+thesis,英语,德英对应,das Studium,德语,同一话题/对应意思
+intend to,英语,德英对应,planen,德语,同一话题/对应意思
+crowded,英语,德英对应,die Stadt,德语,同一话题
+exhausted,英语,德英对应,schlafen,德语,同一话题
+look forward to + doing,英语,德英对应,das Fest,德语,期待节日
